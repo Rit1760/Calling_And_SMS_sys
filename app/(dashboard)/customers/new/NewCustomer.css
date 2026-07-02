@@ -1,0 +1,13 @@
+.new-customer-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.new-customer-breadcrumb:hover {
+  color: var(--color-accent);
+}
+
+.new-customer-card {
+  max-width: 900px;
+}

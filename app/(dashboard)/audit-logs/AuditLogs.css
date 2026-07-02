@@ -1,0 +1,28 @@
+.audit-toolbar {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+.audit-toolbar__search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+}
+.audit-toolbar > *:last-child {
+  min-width: 180px;
+}
+
+.audit-table-card {
+  padding: 0;
+}
+.audit-table-card .table-wrap {
+  padding: 0 var(--space-2);
+}
+.audit-table-card .pagination {
+  padding: var(--space-4);
+}
+
+.audit-cell__target {
+  color: var(--color-text-secondary);
+}

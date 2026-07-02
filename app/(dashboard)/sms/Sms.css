@@ -1,0 +1,58 @@
+.sms-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+}
+.sms-summary__card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.sms-summary__card span {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+}
+.sms-summary__card strong {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+}
+.sms-summary__value--success { color: var(--color-success); }
+.sms-summary__value--warning { color: var(--color-warning); }
+.sms-summary__value--danger { color: var(--color-danger); }
+
+.sms-layout {
+  display: grid;
+  grid-template-columns: 360px minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.sms-compose h3, .sms-log h3 {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-5);
+}
+
+.sms-compose form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.sms-cell__name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-primary);
+}
+.sms-cell__sub {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+}
+
+@media (max-width: 960px) {
+  .sms-layout {
+    grid-template-columns: 1fr;
+  }
+}

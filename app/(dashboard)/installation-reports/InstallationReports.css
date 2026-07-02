@@ -1,0 +1,38 @@
+.ir-toolbar {
+  max-width: 420px;
+  margin-bottom: var(--space-5);
+}
+
+.ir-table-card {
+  padding: 0;
+}
+.ir-table-card .table-wrap {
+  padding: 0 var(--space-2);
+}
+.ir-table-card .pagination {
+  padding: var(--space-4);
+}
+
+.ir-cell__name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-primary);
+}
+.ir-cell__sub {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+}
+
+.ir-checklist {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.ir-check--pass { color: var(--color-success); }
+.ir-check--fail { color: var(--color-danger); }
+
+.ir-checklist__label {
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+}

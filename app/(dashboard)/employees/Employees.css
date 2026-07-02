@@ -1,0 +1,39 @@
+.employees-toolbar {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+.employees-toolbar__search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+}
+.employees-toolbar > *:last-child {
+  min-width: 200px;
+}
+
+.employees-table-card {
+  padding: 0;
+}
+.employees-table-card .table-wrap {
+  padding: 0 var(--space-2);
+}
+.employees-table-card .pagination {
+  padding: var(--space-4);
+}
+
+.employees-cell {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.employees-cell__name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-primary);
+}
+.employees-cell__sub {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+}

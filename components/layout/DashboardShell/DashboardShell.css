@@ -1,0 +1,30 @@
+.dashboard-shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.dashboard-shell__main {
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  transition: margin-left var(--duration-base) var(--ease-out);
+}
+
+.dashboard-shell__main--collapsed {
+  margin-left: var(--sidebar-width-collapsed);
+}
+
+.dashboard-shell__content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-shell__main,
+  .dashboard-shell__main--collapsed {
+    margin-left: 0;
+  }
+}

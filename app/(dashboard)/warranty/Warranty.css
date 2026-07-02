@@ -1,0 +1,34 @@
+.warranty-toolbar {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-5);
+}
+.warranty-toolbar__search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 360px;
+}
+.warranty-toolbar > *:last-child {
+  min-width: 180px;
+}
+
+.warranty-table-card {
+  padding: 0;
+}
+.warranty-table-card .table-wrap {
+  padding: 0 var(--space-2);
+}
+.warranty-table-card .pagination {
+  padding: var(--space-4);
+}
+
+.warranty-cell__name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-primary);
+}
+.warranty-cell__sub {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+}

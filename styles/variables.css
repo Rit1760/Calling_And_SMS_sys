@@ -1,0 +1,169 @@
+
+:root {
+  /* ---- Brand / accent ---- */
+  --color-accent-50: #eff6ff;
+  --color-accent-100: #dbeafe;
+  --color-accent-200: #bfdbfe;
+  --color-accent-300: #93c5fd;
+  --color-accent-400: #60a5fa;
+  --color-accent-500: #3b82f6;
+  --color-accent-600: #2563eb;
+  --color-accent-700: #1d4ed8;
+  --color-accent: var(--color-accent-600);
+  --color-accent-hover: var(--color-accent-700);
+  --color-accent-light: var(--color-accent-50);
+  --color-accent-contrast: #ffffff;
+
+  /* ---- Semantic ---- */
+  --color-success: #16a34a;
+  --color-success-light: #ecfdf3;
+  --color-success-border: #bbf7d0;
+  --color-warning: #d97706;
+  --color-warning-light: #fffbeb;
+  --color-warning-border: #fde68a;
+  --color-danger: #dc2626;
+  --color-danger-light: #fef2f2;
+  --color-danger-border: #fecaca;
+  --color-info: #0891b2;
+  --color-info-light: #ecfeff;
+  --color-info-border: #a5f3fc;
+  --color-critical: #be123c;
+  --color-critical-light: #fff1f2;
+
+  /* ---- Surfaces (light theme default) ---- */
+  --color-bg: #f6f7f9;
+  --color-bg-secondary: #ffffff;
+  --color-bg-tertiary: #eef0f3;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f8fafc;
+  --color-surface-raised: #ffffff;
+  --color-border: #e6e8ec;
+  --color-border-strong: #d5d8de;
+  --color-overlay: rgba(15, 18, 25, 0.48);
+
+  /* ---- Text ---- */
+  --color-text-primary: #14161a;
+  --color-text-secondary: #565c66;
+  --color-text-tertiary: #90959e;
+  --color-text-inverse: #ffffff;
+  --color-text-link: var(--color-accent-600);
+
+  /* ---- Sidebar (always dark for corporate contrast) ---- */
+  --color-sidebar-bg: #12141a;
+  --color-sidebar-bg-hover: #1c1f28;
+  --color-sidebar-border: #22252e;
+  --color-sidebar-text: #b7bcc7;
+  --color-sidebar-text-active: #ffffff;
+  --color-sidebar-active-bg: rgba(59, 130, 246, 0.16);
+
+  /* ---- Radii ---- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* ---- Shadows ---- */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.08), 0 2px 4px rgba(16, 24, 40, 0.04);
+  --shadow-lg: 0 12px 24px rgba(16, 24, 40, 0.10), 0 4px 8px rgba(16, 24, 40, 0.04);
+  --shadow-xl: 0 24px 48px rgba(16, 24, 40, 0.14);
+  --shadow-focus: 0 0 0 4px rgba(37, 99, 235, 0.16);
+
+  /* ---- Glass ---- */
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.4);
+  --glass-blur: 16px;
+
+  /* ---- Spacing scale ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ---- Layout ---- */
+  --sidebar-width: 264px;
+  --sidebar-width-collapsed: 84px;
+  --navbar-height: 68px;
+  --content-max-width: 1600px;
+
+  /* ---- Typography ---- */
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 14px;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 20px;
+  --fs-2xl: 24px;
+  --fs-3xl: 30px;
+  --fs-4xl: 38px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --lh-tight: 1.2;
+  --lh-base: 1.5;
+  --lh-loose: 1.7;
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 420ms;
+
+  /* ---- Z-index scale ---- */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
+
+/* ==========================================================================
+   Dark theme — activated via [data-theme="dark"] on <html>
+   ========================================================================== */
+[data-theme='dark'] {
+  --color-bg: #0b0c0f;
+  --color-bg-secondary: #131519;
+  --color-bg-tertiary: #191c22;
+  --color-surface: #15171c;
+  --color-surface-hover: #1b1e25;
+  --color-surface-raised: #1a1d24;
+  --color-border: #24272f;
+  --color-border-strong: #31353f;
+  --color-overlay: rgba(0, 0, 0, 0.6);
+
+  --color-text-primary: #f2f3f5;
+  --color-text-secondary: #a2a8b4;
+  --color-text-tertiary: #6d7280;
+  --color-text-inverse: #0b0c0f;
+
+  --color-accent-light: rgba(59, 130, 246, 0.14);
+  --color-success-light: rgba(22, 163, 74, 0.14);
+  --color-warning-light: rgba(217, 119, 6, 0.14);
+  --color-danger-light: rgba(220, 38, 38, 0.14);
+  --color-info-light: rgba(8, 145, 178, 0.14);
+  --color-critical-light: rgba(190, 18, 60, 0.16);
+
+  --glass-bg: rgba(21, 23, 28, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.32), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.36), 0 2px 4px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.4), 0 4px 8px rgba(0, 0, 0, 0.24);
+  --shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.5);
+}

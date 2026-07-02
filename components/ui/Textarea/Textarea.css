@@ -1,0 +1,12 @@
+.field__control--textarea {
+  height: auto;
+  padding: var(--space-3);
+  align-items: stretch;
+}
+
+.field__textarea {
+  resize: vertical;
+  min-height: 80px;
+  line-height: var(--lh-base);
+  font-family: var(--font-sans);
+}

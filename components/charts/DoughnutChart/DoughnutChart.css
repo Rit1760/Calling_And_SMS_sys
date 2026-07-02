@@ -1,0 +1,26 @@
+.doughnut-chart {
+  position: relative;
+  width: 100%;
+}
+
+.doughnut-chart__center {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+
+.doughnut-chart__value {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.doughnut-chart__label {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+}
